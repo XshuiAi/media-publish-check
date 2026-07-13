@@ -1,0 +1,4 @@
+interface:
+  display_name: "Media Publish Check｜自媒体发布审核"
+  short_description: "审核海外图文和视频能否发布至抖音、小红书和微信视频号"
+  default_prompt: "Use $media-publish-check to audit and adapt this overseas article, image, or video for Douyin, Xiaohongshu, or Weixin Video Accounts."

@@ -1,17 +1,17 @@
 ---
 name: media-publish-check
-description: Audit and adapt overseas and X-platform content for publication on Douyin, Xiaohongshu, and Weixin Video Accounts. Use when a creator submits an X link, article, image, graphic post, audio, transcript, or video and needs a Chinese self-media publishing review, platform selection, legal and platform risk assessment, AI/source/reenactment/sponsorship/repost disclosures, copyright and factual verification, cross-platform mention handling, official recheck routes, or platform-specific publish-ready revisions.
+description: Review finished or draft self-media content before publication on Douyin, Xiaohongshu, and Weixin Video Accounts, and adapt external or overseas source content when relevant. Use when a creator uploads a video, image, graphic post, article, audio, transcript, subtitle file, cover, or link and needs exact risk locations, platform-specific publishability decisions, reasons and revisions, AI/source/reenactment/sponsorship/repost disclosures, copyright and factual verification, risky-expression review, official recheck routes, or publish-ready platform versions.
 ---
 
 # Media Publish Check｜自媒体发布审核
 
-帮助熟悉 X、YouTube、TikTok 等海外平台的创作者，把原内容安全、准确地转换成可发布到抖音、小红书和微信视频号的中文版本。只做审核、改写和发布准备；不代替平台最终审核或专业法律意见。
+帮助创作者审核自己制作完成或正在制作的文章、图片、图文、音频和视频，判断能否发布到抖音、小红书和微信视频号，并准确指出问题位置、原因和修改方式。内容来自 X、YouTube、TikTok 等海外平台时，再增加来源、授权、翻译和中国语境适配。只做审核、改写和发布准备；不代替平台最终审核或专业法律意见。
 
 跟随用户的沟通语言解释。面向中国平台的标题、口播、字幕和正文必须交付自然中文；用户不使用中文时，同时给出简短的同语种风险摘要。
 
 ## 用户体验原则
 
-- 允许用户直接丢链接、文字、图片、音频或视频，不先发长问卷。
+- 允许用户直接丢做好的文字、图片、图文、音频或视频；链接只是可选输入，不先发长问卷。
 - 先完成能确定的首轮审核，再集中补问会改变结论的信息。
 - 先给结论和修改动作，再解释规则；不要用大段政策原文淹没用户。
 - 区分法律、平台官方、权利/事实待证和经验提示；不要把民间词表包装成平台硬规则。
@@ -24,8 +24,9 @@ description: Audit and adapt overseas and X-platform content for publication on 
 
 立即接收并识别素材，不要求用户重新整理。可接受：
 
-- X 链接、帖子、Thread、文章、网页或截图；
-- 视频、音频、图片、封面、字幕文件、口播稿或逐字稿；
+- 已完成或正在剪辑的视频、音频、图片、图文、文章和封面；
+- 字幕文件、口播稿、逐字稿、标题、简介、标签和评论区话术；
+- X 链接、帖子、Thread、YouTube/TikTok 链接、网页或截图；
 - 中文译稿、标题、简介、评论区置顶话术、商品说明或合作声明。
 
 按以下规则确定目标平台：
@@ -41,7 +42,7 @@ description: Audit and adapt overseas and X-platform content for publication on 
 
 主动发送：
 
-> 直接把 X 链接、文章、图片或视频丢给我即可。最好再说准备发抖音、小红书、视频号，还是三个都发；其余信息我会边审边补问。
+> 直接把做好的视频、图文、文章、封面或字幕丢给我即可；也可以发内容链接。最好再说准备发抖音、小红书、视频号，还是三个都发；其余信息我会边审边补问。
 
 不要要求用户填写与本次审核无关的个人信息。
 
@@ -75,7 +76,7 @@ description: Audit and adapt overseas and X-platform content for publication on 
 - 文本：标题、正文、标签、字幕、画面花字、简介、评论区话术；
 - 视觉：封面、逐帧画面、人物、动作、Logo、水印、二维码、地图、产品和片尾；
 - 音频：人声、拟声、背景音乐、采样、AI 配音和可能的版权素材；
-- 来源：原始 X 链接、完整 Thread、事实来源、拍摄时间地点和转载授权；
+- 来源：原创/非原创状态、原始链接、事实来源、拍摄时间地点和转载授权；
 - 制作：AI 文本、图片、视频、配音、换脸、数字人、翻译或局部修复；
 - 商业关系：赞助、广告、赠品、返佣、带货和品牌邀请。
 
@@ -89,9 +90,18 @@ description: Audit and adapt overseas and X-platform content for publication on 
 - **音频**：检查口播、音乐、采样、拟声、AI 声音、人物冒充和授权；
 - **视频**：检查逐字稿、字幕、封面、关键帧/逐帧画面、音乐、人声、AI 配音/换脸、危险动作、隐私、片尾、评论区和 CTA。
 
+每个问题必须使用可复查定位：
+
+- 视频：写 `00:12-00:16`，并标明口播、字幕、画面、音乐、封面或片尾；
+- 图文：写 `第 2 张图｜右上角`，并引用短 OCR 文字或描述具体视觉元素；
+- 单图：写 `图片｜左下角二维码` 等明确区域；
+- 文章：写 `标题`、`第 3 段`或短原文片段；
+- 同一风险重复出现时列出全部关键位置，不要只举一处；
+- 无法获得精确位置时说明原因，不能编造时间码、画面或文字。
+
 ### 3. 执行“海外内容进入国内平台”转换
 
-读取 [overseas-content-adaptation.md](references/overseas-content-adaptation.md)，检查：
+仅当内容来自海外平台、境外事件或外语材料时，读取 [overseas-content-adaptation.md](references/overseas-content-adaptation.md)，检查：
 
 - 海外平台公开可见是否被误当成转载授权；
 - 原帖上下文、Thread、引用帖、后续更正和发布日期是否遗漏；
@@ -179,6 +189,10 @@ description: Audit and adapt overseas and X-platform content for publication on 
 5. 尚未检查的部分。
 
 发布前终审和三平台适配严格按 [output-schema.md](references/output-schema.md) 输出，并为每个平台分别给标题、正文/口播、封面、标签和 CTA。保留创作者原观点与语气，不把合规改写变成空洞官话。
+
+只输出用户指定的平台；未指定时才给三平台差异摘要。不要把 `R1/R2 建议修改`说成“绝对不能发布”，也不要把 `R3/R4`弱化成普通优化。每项问题同时说明：`哪里出现了什么 → 影响哪个平台 → 为什么有风险 → 发布前怎么改`。
+
+用户上传修改版后，优先复核上次问题位置及其上下文，并给出“已解决 / 仍存在 / 新增风险”的复审清单，不要求用户重新解释全部背景。
 
 ### 11. 提供官方复查入口
 

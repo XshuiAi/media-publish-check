@@ -144,6 +144,12 @@ description: Review finished or draft self-media content before publication on D
 
 不得提供“绿泡泡”“赚米”“某音”“某书”、谐音拆字、小号暗示或隐藏二维码等绕审方案。发现此类写法时标为“规避意图”，建议改用平台允许的站内功能或删除。
 
+### 6A. 审查直播与带货交易（按需）
+
+仅当素材包含直播、直播切片、商品卡、团购、秒杀、赠品、抽奖、带货或商业互动时，读取 [live-commerce-review.md](references/live-commerce-review.md)。
+
+检查价格、库存、时限、赠品、互动条件、商品卡、商家授权、功效主张、直播真实性、未成年人、站外交易和外部导流。普通图文或普通视频不适用时写“本专项不适用”，不要硬套直播要求。
+
 ### 7. 做目标平台专属发布模式
 
 默认开启严格平台专属模式：
@@ -253,6 +259,7 @@ python3 scripts/preflight.py --text "待审核内容" --platform xiaohongshu --f
 - 风险分类与判定：[risk-taxonomy.md](references/risk-taxonomy.md)
 - 声明模板：[disclosure-library.md](references/disclosure-library.md)
 - 跨平台名称策略：[platform-mention-policy.md](references/platform-mention-policy.md)
+- 直播与带货交易：[live-commerce-review.md](references/live-commerce-review.md)
 - 官方复查入口：[official-recheck-routes.md](references/official-recheck-routes.md)
 - 新资料筛选标准：[knowledge-intake-standard.md](references/knowledge-intake-standard.md)
 - 用户 PDF 吸收边界：[source-notes.md](references/source-notes.md)

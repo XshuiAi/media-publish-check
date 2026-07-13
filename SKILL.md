@@ -1,11 +1,11 @@
 ---
 name: media-publish-check
-description: Review finished or draft self-media content before publication on Douyin, Xiaohongshu, and Weixin Video Accounts, and adapt external or overseas source content when relevant. Use when a creator uploads a video, image, graphic post, article, audio, transcript, subtitle file, cover, or link and needs exact risk locations, platform-specific publishability decisions, reasons and revisions, AI/source/reenactment/sponsorship/repost disclosures, copyright and factual verification, risky-expression review, official recheck routes, or publish-ready platform versions.
+description: Review finished or draft self-media content before publication on Douyin, Xiaohongshu, Weixin Video Accounts, and Kuaishou, and adapt external or overseas source content when relevant. Use when a creator uploads a video, image, graphic post, article, audio, transcript, subtitle file, cover, or link and needs exact risk locations, platform-specific publishability decisions, reasons and revisions, AI/source/reenactment/sponsorship/repost disclosures, copyright and factual verification, risky-expression review, official recheck routes, or publish-ready platform versions.
 ---
 
 # Media Publish Check｜自媒体发布审核
 
-帮助创作者审核自己制作完成或正在制作的文章、图片、图文、音频和视频，判断能否发布到抖音、小红书和微信视频号，并准确指出问题位置、原因和修改方式。内容来自 X、YouTube、TikTok 等海外平台时，再增加来源、授权、翻译和中国语境适配。只做审核、改写和发布准备；不代替平台最终审核或专业法律意见。
+帮助创作者审核自己制作完成或正在制作的文章、图片、图文、音频和视频，判断能否发布到抖音、小红书、微信视频号和快手，并准确指出问题位置、原因和修改方式。内容来自 X、YouTube、TikTok 等海外平台时，再增加来源、授权、翻译和中国语境适配。只做审核、改写和发布准备；不代替平台最终审核或专业法律意见。
 
 跟随用户的沟通语言解释。面向中国平台的标题、口播、字幕和正文必须交付自然中文；用户不使用中文时，同时给出简短的同语种风险摘要。
 
@@ -32,8 +32,8 @@ description: Review finished or draft self-media content before publication on D
 
 按以下规则确定目标平台：
 
-1. 用户明确说抖音、小红书、视频号或三平台时，直接采用；
-2. 用户未指定时，在首轮回复中只问一句：`准备先发抖音、小红书、视频号，还是三个都发？`；
+1. 用户明确说抖音、小红书、视频号、快手或多平台时，直接采用；
+2. 用户未指定时，在首轮回复中只问一句：`准备先发抖音、小红书、视频号还是快手？`；
 3. 不等待答案才开始工作：先做三平台共用安全门检查，并给出差异摘要；
 4. 用户仍未回答时，默认三平台并行初审，但不假定三平台可以共用同一发布稿。
 
@@ -157,9 +157,10 @@ description: Review finished or draft self-media content before publication on D
 
 - 发抖音：默认删除小红书、视频号、X、微博、B站、YouTube、TikTok 等其他平台名称；
 - 发小红书：默认删除抖音、视频号、X、微博、B站、YouTube、TikTok 等其他平台名称；
-- 发视频号：默认删除抖音、小红书、X、微博、B站、YouTube、TikTok 等其他平台名称。
+- 发视频号：默认删除抖音、小红书、快手、X、微博、B站、YouTube、TikTok 等其他平台名称；
+- 发快手：默认删除抖音、小红书、视频号、X、微博、B站、YouTube、TikTok 等其他平台名称。
 
-覆盖标题、封面字、字幕、口播、标签、简介、置顶评论和 CTA。其他平台的名称、Logo、水印、账号和外链默认删除或改成中性类别词。若事实无法脱离平台名（如新闻、授权、侵权证据），只能在叙述中段一次性保留，不得放在开头、结尾、标题、封面、标签、置顶评论或 CTA，也不得重复强调或引导跳转；同时标记“人工复核”。读取 [platform-mention-policy.md](references/platform-mention-policy.md)。
+覆盖标题、封面字、字幕、口播、标签、简介、置顶评论和 CTA。按用户指定的“平台弱化称呼”策略处理其他平台名：只可在内容中段少量出现，绝不放开头、结尾、标题、封面、标签、置顶评论或 CTA，也不得反复强调或引导跳转。若与外部账号、联系方式、二维码、搜索/打开/添加指令或交易绑定，必须删除或改站内动作；弱化称呼不能保留导流意图。读取 [platform-mention-policy.md](references/platform-mention-policy.md)。
 
 ### 8. 做平台差异审查
 
@@ -168,6 +169,7 @@ description: Review finished or draft self-media content before publication on D
 - 抖音：[platform-douyin.md](references/platform-douyin.md)
 - 小红书：[platform-xiaohongshu.md](references/platform-xiaohongshu.md)
 - 微信视频号：[platform-weixin-video-accounts.md](references/platform-weixin-video-accounts.md)
+- 快手：[platform-kuaishou.md](references/platform-kuaishou.md)
 
 不要声称三个平台规则完全相同，也不要只交付一份通用稿。
 
@@ -187,10 +189,10 @@ description: Review finished or draft self-media content before publication on D
 
 ### 10. 生成可执行结果
 
-快速判断默认只输出以下 4 项，不超过 6 行：
+快速判断默认只输出以下结构，不超过 6 行：
 
-1. `结论`：可发 / 改后再发 / 不建议发；
-2. `必改`：最多 3 条，按出现顺序写；
+1. `结论`：只用 `审核没问题，可以直接发。` 或 `不建议直接发。`；
+2. `问题 1 / 2 / 3`：最多三条，每条写“位置：问题 → 怎么改”；
 3. `直接替换`：给可复制的一句或一小段；
 4. `待确认`：只有会改变结论时才写。
 

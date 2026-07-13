@@ -1,4 +1,4 @@
 interface:
   display_name: "Media Publish Check｜自媒体发布审核"
-  short_description: "审核图文、文章和视频能否发布至抖音、小红书和微信视频号"
-  default_prompt: "Use $media-publish-check to review this finished video, graphic post, image, or article before publishing to Douyin, Xiaohongshu, or Weixin Video Accounts."
+  short_description: "审核图文、文章和视频能否发布至抖音、小红书、视频号和快手"
+  default_prompt: "Use $media-publish-check to review this finished video, graphic post, image, or article before publishing to Douyin, Xiaohongshu, Weixin Video Accounts, or Kuaishou."

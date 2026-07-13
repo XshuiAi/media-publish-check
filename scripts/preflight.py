@@ -19,7 +19,7 @@ from typing import Any
 SKILL_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_RULES = SKILL_ROOT / "references" / "term-patterns.json"
 SEVERITY_ORDER = {"R4": 4, "R3": 3, "R2": 2, "R1": 1, "R0": 0}
-PLATFORMS = ("all", "douyin", "xiaohongshu", "weixin-video-accounts")
+PLATFORMS = ("all", "douyin", "xiaohongshu", "weixin-video-accounts", "kuaishou")
 
 
 def parse_args() -> argparse.Namespace:

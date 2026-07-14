@@ -71,13 +71,13 @@
 
 ```text
 请安装这个 skill：
-https://github.com/xiaoshui1223/media-publish-check.git
+https://github.com/XshuiAi/media-publish-check.git
 ```
 
 ### 使用 skills CLI
 
 ```bash
-npx -y skills@latest add xiaoshui1223/media-publish-check \
+npx -y skills@latest add XshuiAi/media-publish-check \
   --skill media-publish-check \
   --agent codex \
   --global

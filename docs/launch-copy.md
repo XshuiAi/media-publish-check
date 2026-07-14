@@ -33,7 +33,7 @@
 
 它不靠一张静态违禁词表硬判，也不会承诺“100%过审”。它会一起检查 AI 标注、转载授权、商业合作、来源、画面、音轨、导流、直播话术和平台适配。
 
-GitHub：`https://github.com/xiaoshui1223/media-publish-check`
+GitHub：`https://github.com/XshuiAi/media-publish-check`
 
 ### 版本 B｜痛点切入
 
@@ -48,7 +48,7 @@ GitHub：`https://github.com/xiaoshui1223/media-publish-check`
 
 它的输出只有两种：可以直接发，或者不建议直接发；中间只列最关键的问题、精确位置和可直接替换的修改稿。
 
-开源地址：`https://github.com/xiaoshui1223/media-publish-check`
+开源地址：`https://github.com/XshuiAi/media-publish-check`
 
 ### 版本 C｜面向海外创作者
 
@@ -58,7 +58,7 @@ GitHub：`https://github.com/xiaoshui1223/media-publish-check`
 
 支持视频、图文、文章、字幕、口播稿和链接。
 
-GitHub：`https://github.com/xiaoshui1223/media-publish-check`
+GitHub：`https://github.com/XshuiAi/media-publish-check`
 
 ## 评论区/私信回复
 

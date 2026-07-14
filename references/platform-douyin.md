@@ -1,8 +1,8 @@
 # 抖音审核要点
 
-核验日期：2026-07-12。优先级最高的是抖音 App 当前发布页提示、规则中心、账号通知和最新协议。
+核验日期：2026-07-14。优先级最高的是抖音 App 当前发布页提示、规则中心、账号通知和最新协议。
 
-目标为抖音时，读取 [platform-mention-policy.md](platform-mention-policy.md)：其他平台名称默认做中性泛化；来源、授权和事实比较中的真实名称不得被错误替换。
+目标为抖音时，读取 [platform-mention-policy.md](platform-mention-policy.md)：只保留抖音名称；其他平台全称默认为 R2，首选删除，必须交代渠道时改为透明类别词。外部搜索、账号、联系方式和交易引导按 R3 复核。
 
 ## 官方基线
 
@@ -12,7 +12,7 @@
 
 需要账号/作品检测、规则查询或申诉时，按 [official-recheck-routes.md](official-recheck-routes.md) 给出官方复查卡。
 
-AI 内容同时执行 [legal-baseline.md](legal-baseline.md) 的 AI 标识要求，并使用发布页提供的 AI 内容声明功能。
+短视频先执行 [legal-baseline.md](legal-baseline.md) 的发布页“六选一”必选标注；AI 内容还要执行 AI 生成合成内容的显式标识要求。
 
 ## 发布前检查
 

@@ -36,6 +36,15 @@ class SkillContractTests(unittest.TestCase):
         for phrase in ("别名即可过审", "某音可以过审", "橙色软件可以过审", "只说一次就能过审"):
             self.assertNotIn(phrase, ALL_MD)
 
+    def test_xingtu_specialist_is_optional_and_scoped(self):
+        module = ROOT / "references" / "douyin-xingtu-diversion.md"
+        text = module.read_text(encoding="utf-8")
+        self.assertTrue(module.exists())
+        self.assertIn("可选", text)
+        self.assertIn("不取代", text)
+        for code in ("DYX-01", "DYX-02", "DYX-03", "DYX-04", "DYX-05", "DYX-06", "DYX-07"):
+            self.assertIn(code, text)
+
     def test_local_markdown_links_resolve(self):
         for path in (ROOT / "SKILL.md", *ROOT.joinpath("references").glob("*.md")):
             text = path.read_text(encoding="utf-8")

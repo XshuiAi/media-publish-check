@@ -43,6 +43,7 @@ description: Audit and adapt videos, images, graphic posts, audio, articles, tra
 
 - 海外平台、境外事件或外语材料：读取 [overseas-content-adaptation.md](references/overseas-content-adaptation.md)。
 - 直播、直播切片、商品卡、团购、秒杀、赠品、抽奖或带货：读取 [live-commerce-review.md](references/live-commerce-review.md)。
+- 用户明确说“抖音星图/商单预审/外流/私域/第三方 App 下载”：在抖音通用审核之外，读取 [douyin-xingtu-diversion.md](references/douyin-xingtu-diversion.md)。
 - 用户未指定平台、要求比较或问首发平台：读取 [platform-fit-guide.md](references/platform-fit-guide.md)。
 - 用户问“为什么没流量/是否限流/怎么提高推荐”：读取 [distribution-diagnostics.md](references/distribution-diagnostics.md)。
 - 用户提供新规则、PDF、截图或课程资料：读取 [knowledge-intake-standard.md](references/knowledge-intake-standard.md)。
@@ -74,6 +75,8 @@ description: Audit and adapt videos, images, graphic posts, audio, articles, tra
 - 快手：[platform-kuaishou.md](references/platform-kuaishou.md)
 
 不要把四个平台说成规则相同，也不要用一份通用稿冒充四个平台发布版。
+
+星图专项是“导流与第三方下载高优先级预检”，不是对全部抖音内容的独立合规结论；不能跳过法律基线、证据范围和正式发布页复核。
 
 ## 6. 处理其他平台名称
 
@@ -158,5 +161,6 @@ python3 scripts/preflight.py --file /path/to/content.txt --platform douyin --for
 - 风险分级：[risk-taxonomy.md](references/risk-taxonomy.md)
 - 声明模板：[disclosure-library.md](references/disclosure-library.md)
 - 平台名称：[platform-mention-policy.md](references/platform-mention-policy.md)
+- 星图专项：[douyin-xingtu-diversion.md](references/douyin-xingtu-diversion.md)
 - 分发诊断：[distribution-diagnostics.md](references/distribution-diagnostics.md)
 - 输出格式：[output-schema.md](references/output-schema.md)

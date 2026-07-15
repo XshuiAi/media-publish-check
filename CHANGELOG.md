@@ -2,6 +2,12 @@
 
 All notable changes to this Skill are documented here.
 
+## Unreleased
+
+- Adds an optional Douyin/Xingtu diversion and third-party-download specialist mode with internal `DYX` review codes.
+- Adds an original synthetic evaluation suite and a deterministic dataset validator.
+- Adds an evidence/rights protocol for future owner-consented, anonymized real creator cases.
+
 ## v1.0.0 — 2026-07-14
 
 - First public release of `media-publish-check`.

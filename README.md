@@ -129,6 +129,17 @@ npx -y skills@latest add XshuiAi/media-publish-check \
 - **发布适配**：跨平台名称、二维码、账号、外部跳转、商品卡、标题和封面；
 - **低播放诊断**：先分清官方处置、资格/版权限制与普通内容表现，不把一切都叫“限流”。
 
+### 抖音/星图导流专项模式
+
+如果你在发抖音星图商单，或只想专查“外流、私域、二维码、第三方 App 下载”，可以明确说：
+
+```text
+使用 $media-publish-check 做抖音/星图导流专项预审。
+只查外部联系、站外跳转、第三方下载、福利绑定和画面导向，给我 DYX 代码、位置、修改稿和未检查模态。
+```
+
+这是高优先级专项预检，不代替完整抖音合规审核或平台最终结论。
+
 ## 设计原则
 
 1. **先审证据，再下结论**：看过什么，就只对什么负责。
@@ -151,6 +162,7 @@ media-publish-check/
 ├── SKILL.md                     # Skill 主流程
 ├── agents/openai.yaml           # Codex/Agent 展示信息
 ├── references/                  # 法律基线、平台规则、声明、输出格式
+├── evals/                       # 原创合成案例与评测协议
 ├── scripts/preflight.py         # 文本候选预检（不下最终结论）
 └── scripts/test_*.py            # 行为与结构回归测试
 ```
@@ -160,6 +172,7 @@ media-publish-check/
 ```bash
 python3 -m unittest discover -s scripts -p 'test_*.py' -v
 python3 /path/to/skill-creator/scripts/quick_validate.py .
+python3 scripts/validate_evals.py evals/douyin-xingtu-diversion-v1.json
 ```
 
 ## 更新日志

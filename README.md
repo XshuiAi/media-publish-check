@@ -173,3 +173,9 @@ python3 /path/to/skill-creator/scripts/quick_validate.py .
 ---
 
 **English summary:** A pre-publish review skill for Chinese social platforms. Upload a video, graphic post, article, transcript, or link; get a concise publishability decision, exact issue locations, required disclosures, rights/source checks, and platform-specific revisions for Douyin, Xiaohongshu, Weixin Video Accounts, and Kuaishou.
+
+## 关于作者
+
+**Sherry小水** · AI 博主 / AI Builder
+
+[GitHub](https://github.com/XshuiAi) · [抖音](https://v.douyin.com/9_PhmenzPd4/) · [小红书](https://xhslink.com/m/11P8CyKlR2D)

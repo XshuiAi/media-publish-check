@@ -12,6 +12,8 @@
 
 需要账号/作品检测、规则查询或申诉时，按 [official-recheck-routes.md](official-recheck-routes.md) 给出官方复查卡。
 
+用户明确要发星图商单，或要专查外流、私域、第三方 App 下载时，加载 [douyin-xingtu-diversion.md](douyin-xingtu-diversion.md)。该专项为高优先级预检，不把未固定的规则口径写成平台保证。
+
 短视频先执行 [legal-baseline.md](legal-baseline.md) 的发布页“六选一”必选标注；AI 内容还要执行 AI 生成合成内容的显式标识要求。
 
 ## 发布前检查

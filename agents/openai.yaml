@@ -1,4 +1,4 @@
 interface:
   display_name: "Media Publish Check｜自媒体发布审核"
-  short_description: "审核图文、文章和视频能否发布至抖音、小红书、视频号和快手"
-  default_prompt: "使用 $media-publish-check 审核我要发到抖音、小红书、视频号或快手的内容，简洁告诉我能否直接发、问题位置和修改稿。"
+  short_description: "审核内容能否发布，并可在本机积累个人账号复盘经验"
+  default_prompt: "使用 $media-publish-check 审核我要发到抖音、小红书、视频号或快手的内容，简洁告诉我能否直接发、问题位置和修改稿；我明确要求时，再在本机保存或调用我的账号经验。"

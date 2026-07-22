@@ -1,0 +1,38 @@
+name: Bug report / 使用异常
+description: Report a reproducible installation, workflow, or output-format defect.
+title: "bug: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请勿提交原视频、完整私人聊天记录、未授权的人脸/声音素材、账号密码或任何个人隐私。
+        Please do not submit raw private media, credentials, or identifiable personal information.
+  - type: input
+    id: environment
+    attributes:
+      label: Agent and environment
+      description: e.g. Codex desktop, Claude Code, Cursor; include the Skill version/commit if known.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect the Skill to do?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Use a minimized, anonymized example. Remove names, contact details, raw media, and private links.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Include the prompt and only the minimum safe material needed to reproduce the issue.
+    validations:
+      required: true

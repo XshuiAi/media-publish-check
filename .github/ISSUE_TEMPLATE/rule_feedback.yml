@@ -1,0 +1,49 @@
+name: Rule source or platform-feedback report / 规则来源或平台反馈
+description: Share an official rule update or an anonymized, owner-consented platform result for review.
+title: "rule: "
+labels: [rule-feedback]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        只提交可公开、已脱敏且你有权分享的材料。单次低播放不是违规证据；请勿上传完整私人媒体、账号资料或未获授权的处罚截图。
+        Share only public, anonymized, owner-consented material. A single low-view result is not evidence of a rule.
+  - type: dropdown
+    id: type
+    attributes:
+      label: Feedback type
+      options:
+        - Official rule or help-center update
+        - Owner-consented anonymized platform feedback
+        - Possible ambiguity requiring research
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Douyin
+        - Xiaohongshu
+        - Weixin Video Accounts
+        - Kuaishou
+        - General / multiple platforms
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source URL or public evidence
+      description: Prefer a direct official rule/help-center link and include the date you checked it.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What should change?
+      description: State the proposed rule wording, scope, and why it differs from the current Skill. Do not paste private or copyrighted material unnecessarily.
+    validations:
+      required: true
+  - type: textarea
+    id: anonymized_result
+    attributes:
+      label: Optional anonymized result
+      description: If sharing platform feedback, include only facts you own and are permitted to share: target platform, content category, action, result, date range, and uncertainty.

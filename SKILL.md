@@ -77,7 +77,7 @@ description: Audit and adapt videos, images, graphic posts, audio, articles, tra
 - 转载来源与授权；
 - 个人观点或非专业建议。
 
-声明不是免责护身符：“转载”不等于获权，“个人观点”不能修复虚假、侵权、无资质或违法广告。
+声明本身不能解决授权、真实性、资质或违法广告问题；“转载”也不代表已经获得授权。
 
 ## 5. 做目标平台增量审核
 

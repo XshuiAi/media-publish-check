@@ -4,6 +4,8 @@ All notable changes to this Skill are documented here.
 
 ## Unreleased
 
+- Adds Chinese and English search-intent pages for Weixin Video Accounts, Kuaishou live commerce, China creator publishing rules, and overseas creator adaptation.
+- Expands the public sitemap and homepage/README navigation to eight discovery paths.
 - Adds a bilingual GitHub Pages landing site, four task-specific discovery pages, sitemap and crawl guidance for public discovery.
 - Adds structured GitHub feedback templates and contribution guidance, separating product discussion, reproducible defects, official rule sources, and owner-consented anonymized feedback.
 - Adds opt-in, local-only personal account memory and review: only creator-confirmed, minimized feedback is stored outside the public repository; draft reminders require explicit activation.

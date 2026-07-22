@@ -18,6 +18,10 @@
 | 发布小红书图文或视频前审封面、正文、合作标注和站外信息 | [小红书笔记审核](https://xshuiai.github.io/media-publish-check/xiaohongshu-publish-check/) |
 | 确认 AI 图片、视频、配音或数字人该如何如实标注 | [AI 内容标注检查](https://xshuiai.github.io/media-publish-check/ai-content-label-check/) |
 | 同一条内容要分别发抖音、小红书、视频号、快手 | [跨平台发布适配](https://xshuiai.github.io/media-publish-check/cross-platform-publish-check/) |
+| 发布视频号前审视频、素材、AI 使用与发布页信息 | [视频号发布前审核](https://xshuiai.github.io/media-publish-check/weixin-video-accounts-publish-check/) |
+| 审快手直播、商品卡、带货口播、价格和赠品 | [快手直播与带货话术审核](https://xshuiai.github.io/media-publish-check/kuaishou-live-commerce-review/) |
+| 先理解四大中国平台的发布前通用检查项 | [中国自媒体发布规则清单](https://xshuiai.github.io/media-publish-check/china-social-media-publish-rules/) |
+| 从 X、YouTube、TikTok 进入中国自媒体平台 | [Overseas creator guide](https://xshuiai.github.io/media-publish-check/for-overseas-creators/) |
 
 ## 它解决什么问题
 

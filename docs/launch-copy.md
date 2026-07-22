@@ -25,6 +25,26 @@
 
 ## 社交平台发布文案
 
+### X 英文持续分发模板
+
+#### 版本 D｜海外创作者问题
+
+    Publishing the same video on TikTok, X, Douyin, and Xiaohongshu is not a copy-paste job.
+
+    Before posting in China, I check the actual video, captions, source rights, AI use, commercial disclosures, and platform-specific publishing context.
+
+    Media Publish Check is an open-source Skill for that pre-publish review:
+    https://xshuiai.github.io/media-publish-check/for-overseas-creators/
+
+#### 版本 E｜单个问题页
+
+    If you publish on Weixin Video Accounts, a clean script is only one part of the release.
+
+    This checklist covers the video, captions, cover, music, source rights, AI use, and publishing-page context:
+    https://xshuiai.github.io/media-publish-check/weixin-video-accounts-publish-check/
+
+每次只选一个真实问题页分发，配合自己的审核过程、公开规则链接或已匿名化的经验。不要把同一段宣传文案连续复制到多条帖文。
+
 ### 版本 A｜简洁发布
 
 我做了一个给国内自媒体创作者用的发布前审核 Skill：**Media Publish Check**。

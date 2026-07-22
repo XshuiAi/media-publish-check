@@ -1,10 +1,23 @@
-# Media Publish Check｜自媒体发布审核
+# Media Publish Check｜自媒体发布审核 Skill
 
-> 把准备发布到抖音、小红书、微信视频号、快手的内容先交给 AI 审一遍：告诉你能不能直接发、问题在哪、该怎么改。
+> 把准备发布到抖音、小红书、微信视频号、快手的内容先交给 AI 审一遍：告诉你能不能直接发、问题在哪、该怎么改。<br>
+> An AI-assisted pre-publish review Skill for Chinese creator platforms: identify issues, required disclosures, and platform-specific revisions before you post.
 
 **Media Publish Check** 是面向中国自媒体发布场景的预审 Skill。它适合从 X、YouTube、TikTok 等海外平台进入中国平台的创作者，也适合已经在国内做内容、希望在发布前检查视频、图文、文章与直播话术的团队。
 
 你可以直接上传成片、图文、文章、字幕、口播稿、封面或链接。Skill 会检查文字、画面、音轨、来源、授权、AI 使用、商业关系与平台差异，最后给出简洁、可执行的修改结论。
+
+**官方网站（双语、无需注册）：** [xshuiai.github.io/media-publish-check](https://xshuiai.github.io/media-publish-check/)<br>
+**反馈与讨论：** [GitHub Discussions](https://github.com/XshuiAi/media-publish-check/discussions) · [提交可复现问题或规则来源](https://github.com/XshuiAi/media-publish-check/issues/new/choose)
+
+## 从你要解决的问题进入
+
+| 你要做什么 | 对应入口 |
+|---|---|
+| 发布抖音视频前审口播、字幕、封面、AI 标注和导流 | [抖音发布前审核](https://xshuiai.github.io/media-publish-check/douyin-publish-check/) |
+| 发布小红书图文或视频前审封面、正文、合作标注和站外信息 | [小红书笔记审核](https://xshuiai.github.io/media-publish-check/xiaohongshu-publish-check/) |
+| 确认 AI 图片、视频、配音或数字人该如何如实标注 | [AI 内容标注检查](https://xshuiai.github.io/media-publish-check/ai-content-label-check/) |
+| 同一条内容要分别发抖音、小红书、视频号、快手 | [跨平台发布适配](https://xshuiai.github.io/media-publish-check/cross-platform-publish-check/) |
 
 ## 它解决什么问题
 
@@ -111,6 +124,18 @@ npx -y skills@latest add XshuiAi/media-publish-check \
 请告诉我短视频发布页该选什么标注、视频内该怎么说明，以及是否还有肖像或声音授权问题。
 ```
 
+### 可选：让它记住你自己的账号经验
+
+这是一套**本地、可选、不会共享**的个人复盘能力。开启后，资料只放在你自己电脑的 `~/.codex/data/media-publish-check/`；不会上传到本仓库、不会收集其他创作者的数据，也不会保存原视频或全文。
+
+```text
+使用 $media-publish-check 开启个人账号记忆，账号代号叫 xiaoshui。
+以后我说“保存这次审核”“复盘这条内容”或“按我的经验库审核”时，
+只保存我确认过的、已脱敏的审核结果；候选规则必须先让我确认才生效。
+```
+
+它不会因为一次低播放或没有反馈就自我脑补“被限流”。只有你明确提交了实际结果，才会生成仅属于你账号的候选提醒；你不确认，它不会影响之后的审核。
+
 ### 4. 审带货或直播话术
 
 ```text
@@ -161,9 +186,12 @@ npx -y skills@latest add XshuiAi/media-publish-check \
 media-publish-check/
 ├── SKILL.md                     # Skill 主流程
 ├── agents/openai.yaml           # Codex/Agent 展示信息
+├── docs/                        # 双语官网、问题入口、sitemap 与公开传播文案
+├── .github/                     # GitHub Pages、反馈表单与社区入口
 ├── references/                  # 法律基线、平台规则、声明、输出格式
 ├── evals/                       # 原创合成案例与评测协议
 ├── scripts/preflight.py         # 文本候选预检（不下最终结论）
+├── scripts/account_memory.py    # 本机、可选的个人账号复盘工具
 └── scripts/test_*.py            # 行为与结构回归测试
 ```
 
@@ -178,6 +206,14 @@ python3 scripts/validate_evals.py evals/douyin-xingtu-diversion-v1.json
 ## 更新日志
 
 查看 [CHANGELOG.md](CHANGELOG.md)。
+
+## 贡献与反馈
+
+- 有使用经验、功能想法或不确定的边界问题：到 [Discussions](https://github.com/XshuiAi/media-publish-check/discussions) 交流；
+- 发现可复现的安装/流程问题，或有可核验的官方规则来源：使用 [Issue 模板](https://github.com/XshuiAi/media-publish-check/issues/new/choose)；
+- 想贡献代码、规则或原创评测案例：先阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+请不要提交原始私人视频、完整聊天记录、账号资料、未经授权的截图或他人素材。一次低播放也不能直接作为“限流”或规则变化的证据。
 
 ## License
 

@@ -4,6 +4,9 @@ All notable changes to this Skill are documented here.
 
 ## Unreleased
 
+- Adds a bilingual GitHub Pages landing site, four task-specific discovery pages, sitemap and crawl guidance for public discovery.
+- Adds structured GitHub feedback templates and contribution guidance, separating product discussion, reproducible defects, official rule sources, and owner-consented anonymized feedback.
+- Adds opt-in, local-only personal account memory and review: only creator-confirmed, minimized feedback is stored outside the public repository; draft reminders require explicit activation.
 - Adds an optional Douyin/Xingtu diversion and third-party-download specialist mode with internal `DYX` review codes.
 - Adds an original synthetic evaluation suite and a deterministic dataset validator.
 - Adds an evidence/rights protocol for future owner-consented, anonymized real creator cases.

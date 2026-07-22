@@ -1,11 +1,24 @@
 ---
 name: media-publish-check
-description: Audit and adapt videos, images, graphic posts, audio, articles, transcripts, subtitles, covers, livestream scripts, product claims, and reposted or overseas content before publishing on 抖音/Douyin、小红书/Xiaohongshu、微信视频号/Weixin Video Accounts、快手/Kuaishou. Use for requests such as “能不能发”“发布前审核”“查违禁词/敏感词”“会不会限流”“检查口播/字幕/封面/导流/带货”“标注 AI/转载/演绎/广告/个人观点”, or to produce platform-specific publish-ready revisions with exact risk locations.
+description: Audit and adapt videos, images, graphic posts, audio, articles, transcripts, subtitles, covers, livestream scripts, product claims, and reposted or overseas content before publishing on 抖音/Douyin、小红书/Xiaohongshu、微信视频号/Weixin Video Accounts、快手/Kuaishou. Use for requests such as “能不能发”“发布前审核”“查违禁词/敏感词”“会不会限流”“检查口播/字幕/封面/导流/带货”“标注 AI/转载/演绎/广告/个人观点”, “按我的经验库审核”“保存这次审核”“复盘这条内容”, or to produce platform-specific publish-ready revisions with exact risk locations.
 ---
 
 # Media Publish Check｜自媒体发布审核
 
 审核用户已经完成或正在制作的内容，给出可执行的发布判断、精确问题位置和修改稿。把法律风险、平台规则、权利/事实待证、平台发布策略和分发优化分开；不把民间词表、单个词命中或所谓“限流经验”伪装成官方规则。
+
+## 个人账号记忆与复盘（可选、本地）
+
+仅在用户明确说“开启个人账号记忆 / 按我的经验库审核 / 保存这次审核 / 复盘这条内容 / 查看我的账号规则”时，读取 [personal-account-memory.md](references/personal-account-memory.md)。遵守：
+
+- 资料默认只写入当前用户电脑的 `~/.codex/data/media-publish-check/`；不上传、不共享、不写入本 Skill 文件夹或公开仓库，也不读取其他账号目录。
+- 未经用户明确要求，不创建档案、不保存内容、不追问反馈；普通审核流程保持不变。
+- 首次开启时，只询问一个本地账号代号；用 `scripts/account_memory.py init` 创建空档案。不要索要姓名、手机号、账号密码、完整原片、订单或聊天记录。
+- 用户说“保存这次”时，只记录平台、内容形式、风险标签、审核结论和用户同意保存的简短摘要；默认不保存原始视频、图片、全文、联系方式或未脱敏通知。
+- 用户说“复盘这条”时，使用简短复盘卡记录：`已发布/未发布`、`正常/收到通知/驳回/未知`、以及可选的已脱敏通知摘要。不能把低播放当作违规反馈。
+- 每次复盘后运行 `scripts/account_memory.py rebuild-candidates`。它只能生成“候选账号提醒”；只有用户明确说“启用候选规则”后，才可写入本地生效规则。
+- “按我的经验库审核”时，先运行 `scripts/account_memory.py context`，最多带入 3 条与目标平台和风险标签匹配的已启用提醒。它们仅是账号经验，不得覆盖法律、平台官方规则、授权事实或当前证据。
+- 独立 Skill 不能在用户离开后主动发消息或后台追踪发布结果。用户下次回来时，可在不打断当前审核的前提下，用一行询问未回收案例的结果；用户不反馈就保持 `未知`，绝不自行推断。
 
 ## 直接开始
 
@@ -47,6 +60,7 @@ description: Audit and adapt videos, images, graphic posts, audio, articles, tra
 - 用户未指定平台、要求比较或问首发平台：读取 [platform-fit-guide.md](references/platform-fit-guide.md)。
 - 用户问“为什么没流量/是否限流/怎么提高推荐”：读取 [distribution-diagnostics.md](references/distribution-diagnostics.md)。
 - 用户提供新规则、PDF、截图或课程资料：读取 [knowledge-intake-standard.md](references/knowledge-intake-standard.md)。
+- 用户开启个人账号记忆、保存审核或提交发布反馈：读取 [personal-account-memory.md](references/personal-account-memory.md)。
 
 普通内容不要硬套直播规则；单平台审核不要加载无关平台文件。
 
@@ -163,4 +177,5 @@ python3 scripts/preflight.py --file /path/to/content.txt --platform douyin --for
 - 平台名称：[platform-mention-policy.md](references/platform-mention-policy.md)
 - 星图专项：[douyin-xingtu-diversion.md](references/douyin-xingtu-diversion.md)
 - 分发诊断：[distribution-diagnostics.md](references/distribution-diagnostics.md)
+- 个人账号记忆：[personal-account-memory.md](references/personal-account-memory.md)
 - 输出格式：[output-schema.md](references/output-schema.md)

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 使用经验与功能想法
+    url: https://github.com/XshuiAi/media-publish-check/discussions
+    about: 请在 Discussions 分享使用体验、讨论产品方向或提出非紧急想法。
+  - name: Usage ideas and product discussion
+    url: https://github.com/XshuiAi/media-publish-check/discussions
+    about: Use Discussions for usage stories, ideas, and non-urgent product conversations.

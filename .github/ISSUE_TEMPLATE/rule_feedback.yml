@@ -6,8 +6,10 @@ body:
   - type: markdown
     attributes:
       value: |
-        只提交可公开、已脱敏且你有权分享的材料。单次低播放不是违规证据；请勿上传完整私人媒体、账号资料或未获授权的处罚截图。
-        Share only public, anonymized, owner-consented material. A single low-view result is not evidence of a rule.
+        此表单用于公开提交给项目维护者的规则反馈。
+        日常内容审核请把自己的视频、图片、文案或口播稿直接上传给你安装了 Skill 的 Agent。
+        提交到这里的内容会公开显示；请只提供你有权公开、已脱敏的简短说明，不要上传完整私人媒体、账号资料或未获授权的处罚截图。单次低播放不能单独证明一条平台规则。
+        This public form is for rule feedback, not day-to-day content review. Upload your own content directly to your own Agent for review. Share only a brief, anonymized summary here.
   - type: dropdown
     id: type
     attributes:

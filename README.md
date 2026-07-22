@@ -21,7 +21,7 @@
 
 ## 它解决什么问题
 
-不是再给你一张静态“违禁词表”，而是回答真正影响发布的几个问题：
+它围绕真正影响发布的关键问题给出判断：
 
 - 这条内容能不能发？
 - 哪一秒、哪一张图、哪一句有问题？
@@ -213,7 +213,9 @@ python3 scripts/validate_evals.py evals/douyin-xingtu-diversion-v1.json
 - 发现可复现的安装/流程问题，或有可核验的官方规则来源：使用 [Issue 模板](https://github.com/XshuiAi/media-publish-check/issues/new/choose)；
 - 想贡献代码、规则或原创评测案例：先阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
-请不要提交原始私人视频、完整聊天记录、账号资料、未经授权的截图或他人素材。一次低播放也不能直接作为“限流”或规则变化的证据。
+日常使用时，你可以直接把自己要发布的视频、图片、文案或口播稿上传给安装了 Skill 的 Agent 审核。Skill 不会把素材提交到 GitHub 或本项目的公开经验库；内容如何由 Agent 服务处理，以你所用 Agent 的隐私设置为准。
+
+GitHub 的 Discussions 和 Issue 是公开反馈区。提交规则建议、Bug 或案例说明时，请只提供你有权公开的脱敏摘要，不要附上完整私人视频、聊天记录、账号资料、未经授权的截图或他人素材。一次低播放只能作为一次内容表现记录，不能单独证明“限流”或规则发生变化。
 
 ## License
 
